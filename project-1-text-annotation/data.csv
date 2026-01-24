@@ -1,0 +1,89 @@
+sentence,label
+This product is amazing,Positive
+This is okay I guess,Neutral
+I hate waiting so long,Negative
+Not bad but could be better,Neutral
+Wow! outstanding job,Positive
+This sucks it doesn't even work,Negative
+I love this service,Positive
+It works fine,Neutral
+Completely disappointed,Negative
+Best experience ever,Positive
+Not sure about it,Neutral
+Terrible quality,Negative
+Great value for money,Positive
+Seems reasonable,Neutral
+Waste of time,Negative
+Absolutely fantastic,Positive
+It does what it should,Neutral
+Really frustrating,Negative
+Exceeded my expectations,Positive
+Average performance,Neutral
+Total disaster,Negative
+Highly recommend,Positive
+Nothing special,Neutral
+Very poor service,Negative
+Excellent support,Positive
+Could be better,Neutral
+Awful experience,Negative
+Love every bit,Positive
+Acceptable quality,Neutral
+Hate the design,Negative
+Incredible value,Positive
+Meets expectations,Neutral
+Never again,Negative
+Five stars,Positive
+Decent enough,Neutral
+Absolutely horrible,Negative
+Perfect product,Positive
+Mediocre at best,Neutral
+Completely useless,Negative
+Outstanding results,Positive
+Fairly decent,Neutral
+Major letdown,Negative
+Wonderful service,Positive
+Standard quality,Neutral
+Disappointing overall,Negative
+Exceptional quality,Positive
+Takes some getting used to,Neutral
+Dreadful product,Negative
+Brilliant job,Positive
+Sufficient for needs,Neutral
+Utterly terrible,Negative
+Magnificent experience,Positive
+Adequate performance,Neutral
+Painfully slow,Negative
+Superb quality,Positive
+So-so experience,Neutral
+Really bad timing,Negative
+Fantastic results,Positive
+Fair enough,Neutral
+Completely wrong,Negative
+Lovely product,Positive
+Passable quality,Neutral
+Horrendous service,Negative
+Remarkable,Positive
+Just okay,Neutral
+Infuriating,Negative
+Phenomenal,Positive
+Adequate,Neutral
+Unacceptable,Negative
+Splendid,Positive
+Lukewarm,Neutral
+Repulsive,Negative
+Exquisite,Positive
+Tolerable,Neutral
+Abysmal,Negative
+Tremendous,Positive
+Forgettable,Neutral
+Dreadful,Negative
+Superb,Positive
+Bland,Neutral
+Appalling,Negative
+Outstanding,Positive
+Monotonous,Neutral
+Vile,Negative
+Marvelous,Positive
+Forgettable experience,Neutral
+Catastrophic,Negative
+Wonderful,Positive
